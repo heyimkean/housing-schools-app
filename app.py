@@ -151,7 +151,7 @@ if mode == "Search":
             st.caption("Click ⭐ in the row to save that flat as a favourite.")
 
             # Only show first 50 rows with favourite buttons to keep UI manageable
-            display_flats = flats.head(50)
+            display_flats = flats
 
             # Header row
             header_cols = st.columns([1, 2, 2, 2, 2, 2, 2, 2, 1])
@@ -195,7 +195,7 @@ if mode == "Search":
         else:
             st.caption("Click ⭐ in the row to save that school as a favourite.")
 
-            display_schools = schools.head(50)
+            display_schools = schools
 
             # Header row
             header_cols = st.columns([1, 3, 2, 3, 2, 2, 1])
