@@ -18,7 +18,7 @@ st.set_page_config(page_title="Housing & Schools", layout="wide")
 
 # SQL DB connection (same as in search_logic.py)
 engine = create_engine(
-    "mysql+pymysql://root:kean3473@localhost:3306/housingDB",
+    "mysql+pymysql://root:your_password@localhost:3306/housingDB",
     future=True
 )
 

@@ -9,7 +9,7 @@ from mongo_logic import save_search
 # --- 1) DB connection --------------------------------------------------------
 # change password if needed
 engine = create_engine(
-    "mysql+pymysql://root:kean3473@localhost:3306/housingDB",
+    "mysql+pymysql://root:your_password@localhost:3306/housingDB",
     future=True,
 )
 
